@@ -149,6 +149,7 @@ fs.existsPath(path).then(exists => {
 fs.isReady()
 ```
 
+If fs.init has been called and resolved without error, then fs should be ready. This means the function returns true at this moment. 
 
 
 
