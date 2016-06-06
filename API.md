@@ -32,6 +32,16 @@ The reason why it talks about fileEntry above is sometimes you may need to perfo
 
 When error happened, fs decorates the error to a new customized Error with human-friendly message and throw it out. Also, the original error object is referenced as property in the Error.
 
+## Request quota
+>To use PERSISTENT storage, you must obtain permission from the user to store peristent data. The same restriction doesn't apply to TEMPORARY storage because the browser may choose to evict temporarily stored data at its discretion.
+
+```
+fs.requestQuota(bytes).then( grantBytes => {
+ //...
+})
+```
+
+The default bytes is 10 MB if bytes is not prodived to this function.
 
 ## Init
 Before any operations,  init the local file system is required.
