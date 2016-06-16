@@ -33,6 +33,8 @@ The reason why it talks about fileEntry above is sometimes you may need to perfo
 When error happened, fs decorates the error to a new customized Error with human-friendly message and throw it out. Also, the original error object is referenced as property in the Error.
 
 ## Request quota
+It's necessary to request quota if persistent storage required.
+
 >To use PERSISTENT storage, you must obtain permission from the user to store peristent data. The same restriction doesn't apply to TEMPORARY storage because the browser may choose to evict temporarily stored data at its discretion.
 
 ```
@@ -47,10 +49,10 @@ The default bytes is 10 MB if bytes is not prodived to this function.
 Before any operations,  init the local file system is required.
 
 ```
-fs.init(bytes).then(onSuccess, onError)
+fs.init(bytes,type).then(onSuccess, onError)
 ```
 @bytes Number 
-
+@type storage type: window.TEMPORARY(default) or window.PERSISTENT
 Eg.
 ```
 fs.init(10*1024).then(filesystem => {
@@ -116,7 +118,7 @@ fs.rmFile(path).then(onSuccess, onError)
 @path String
 * Read file content
 ```
-fs.readFile(path).then((content, fileEntry) => {
+fs.readFile(path).then(content => {
 	console.log(content)
 }, onError)
 ```
