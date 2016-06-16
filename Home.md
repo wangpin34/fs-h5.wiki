@@ -4,3 +4,4 @@ Several days ago I started to learn how to create an notebook app based on cordo
 
 # Table of Contents
 * [API](https://github.com/wangpin34/fs-h5/wiki/API)
+* [Using Entry](https://github.com/wangpin34/fs-h5/wiki/Using-Entry)
