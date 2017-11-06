@@ -1,11 +1,11 @@
 # Introduction
-This page include all API usage. When this api released, fs-h5@2.0.0 also relased with a new import change - promisify  API - for better usage. So this page only convers the promisify API.
+This page include all APIs. 
 
 ## Definition
 
 * entry
 
-In HTML5 file system, when we try to get a directory or file, it returns an entry which contains some key properties. There are two kinds of entries, one is dirEntry and another one is fileEntry. And dirEntry share many properties in fileEntry. Most of them comes from interface Entry.
+In HTML5 file system, when we try to get a directory or file, it returns an entry which contains lots of key properties. There are two kinds of entries, one is dirEntry and another one is fileEntry. And dirEntry share many properties in fileEntry. Most of them comes from interface **Entry**.
 
 Following are properties fileEntry has:
 ```
